@@ -1,0 +1,4 @@
+node_modules/
+*.log
+nullifiers.json
+.DS_Store

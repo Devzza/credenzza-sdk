@@ -1,0 +1,31 @@
+{
+  "name": "credenzza-sdk",
+  "version": "0.1.0",
+  "description": "Verifiable Credential SDK a holder controls: revocable in real time, recoverable without the issuer.",
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./stores/file": "./stores/file.js",
+    "./stores/memory": "./stores/memory.js",
+    "./stores/none": "./stores/none.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "verifiable-credentials",
+    "vc",
+    "w3c",
+    "revocation",
+    "nullifier",
+    "recovery",
+    "ed25519",
+    "secp256k1"
+  ]
+}
