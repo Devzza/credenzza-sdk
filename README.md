@@ -50,6 +50,8 @@ npm test              # the seven proofs + unit coverage
 npm run demo          # issue -> verify -> revoke -> NO MATCH -> recover -> VALID
 ```
 
+To use it in another project (not on npm yet): `npm install github:Devzza/credenzza-sdk`.
+
 ```js
 import { issue, verify, revoke, recover, generateKey, memoryStore } from 'credenzza-sdk';
 
